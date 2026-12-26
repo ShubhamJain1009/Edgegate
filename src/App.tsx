@@ -66,22 +66,22 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#060911] text-slate-100">
-      <header className="sticky top-0 z-30 border-b border-slate-800/80 bg-[#060911]/90 backdrop-blur-xl">
+    <div className="min-h-screen bg-[#0B0714] text-violet-50">
+      <header className="sticky top-0 z-30 border-b border-violet-950/80 bg-[#0B0714]/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-500/15 text-amber-300">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-violet-400/35 bg-violet-500/20 text-violet-300 shadow-sm shadow-violet-500/20">
               <Shield className="h-4 w-4" />
             </div>
             <div>
               <h1 className="font-display text-base font-bold text-white">EdgeGate</h1>
-              <p className="font-mono text-[11px] text-slate-400">
+              <p className="font-mono text-[11px] text-violet-300/70">
                 API Rate Limiter (Token Bucket / Sliding / Fixed) &amp; Circuit Breaker Lab
               </p>
             </div>
           </div>
 
-          <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] text-emerald-300">
+          <span className="rounded-full border border-teal-400/35 bg-teal-500/15 px-3 py-1 font-mono text-[11px] text-teal-300">
             ● Live WS Telemetry
           </span>
         </div>
@@ -89,7 +89,7 @@ export function App() {
 
       <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
         {!telemetry ? (
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-10 text-center font-mono text-xs text-slate-400">
+          <div className="rounded-2xl border border-[#261D3D] bg-[#130E22]/75 p-10 text-center font-mono text-xs text-violet-300/70">
             Connecting to EdgeGate Gateway (port 4200)...
           </div>
         ) : (
